@@ -4,11 +4,11 @@ Fecha: 14/2/2020 y 19/2/2020
 
 **Materia:**
 
-**POO**
+# **POO**
 
 Palabras claves: Atributos, comportamientos.
 
-**Paradigma:**
+## **Paradigma:**
 Es el estilo fundamental de la programación.
 Forma de construir la estructura y elemento sobre programas computacionales.
 Es la forma como el lenguaje ve al mundo.
@@ -16,13 +16,13 @@ Es la forma como el lenguaje ve al mundo.
 * ### Funcional:
 Matemáticas y funciones para tratar de interpretar el mundo real. EJ: Scheme, Lisp, F#
 
-* Imperativo:
+* ### Imperativo:
 Trata de modelar el mundo con pasos, comandos y estructuras. EJ: C, C++, PHP
 
-* Lógico:
+* ### Lógico:
 Se basa en los conceptos de lógica matemática (axioma, reglas de inferencia y queries), se trabaja con el concepto de unificación. EJ: Prolog
 
-* Objeto:
+* ### Objeto:
 El mundo real está moldeado en objetos. EJ: C++, C#, SmallTalk
 
 
