@@ -37,41 +37,41 @@ Es una representación inexacta de la realidad
 Abstracción es la capacidad de los humanos para crear representaciones de la realidad.
 Excluir los detalles no relevantes, para enfocarme en lo que realmente importa.
 Es la forma en la que le damos solución a un problema de la vida real, pero a nuestra manera.
-### * Encapsulación
+* ### Encapsulación
 Empaquetamos atributos y comportamientos en los objetos.
 Asignar un bloque de memoria para asignar el objeto que se está declarando.
 Los objetos tienen la capacidad de esconder información.
 Empaquetar información de los objetos, para que no sean de acceso público.
-* Clases
+* ### Clases
 Plantilla, o molde.
 Como deberia de verse un objeto una vez este hecho.
 Las clases definen los atributos y los métodos de un objeto.
-* Atributo
+* ### Atributo
 Características cualificables y cuantificables.
-* Método
+* ### Método
 Definen la interfaz de un objeto.
 Solo puede interactuar con la interfaz.
 Intercambio de mensajes.
-* Instancia
+* ### Instancia
 Crear un objeto a partir del molde (clase).
 Una instancia(Objeto de ejecución) == Clase(Molde)
 Instancia y objetos son entidades por separado.
 Método se ejecuta específicamente en una instancia, pero si se utiliza la misma clase.
-* Herencia
+* ### Herencia
 En la vida real existe la jerarquía, por ejemplo un árbol genético
 Cada familia comparten atributos y métodos.
 Las clases pueden compartir atributos y métodos usando herencia. Básicamente una relación padre-hijo, la clase padre se llama clase base o superclase y la clase hija se conoce como clase derivada o subclases.
 La subclase aparte de heredar los métodos y atributos, puede  modificarlos, añadir o eliminar métodos y atributos de la clase padre.
 La herencia es una buena forma de reutilizar código. Al inicio será difícil pero eventualmente es natural. 
-* Polimorfismo
+* ### Polimorfismo
 Está bastante relacionado a herencia. No existe el polimorfismo si no existiera la herencia.
 Permite tratar diferentes objetos como si fueran lo mismo.
 Una subclase puede modificar los métodos que hereda de la padre. Esto se llama sobreescritura; modificar el código interno de un método que yo heredé de un padre. Se definió un método abstracto: es el que en una clase padre se define pero no tiene un funcionamiento, hasta que una clase hija le define el funcionamiento, el opuesto es el método concreto.
-* Herencia + sobreescritura = polimorfismo.
+* ### Herencia + sobreescritura = polimorfismo.
 Si yo llamo un método cuando estoy heredando, se está llamando a la copia mía.
-* Sobrecarga y sobreescritura son cosas diferentes, la sobrecarga es la capacidad de, en una misma clase, tener 2 o mas métodos con el mismo nombre, pero con diferentes atributos o parámetros. Varios métodos que se llaman igual pero con diferentes parámetros, diferentes returns.
+* ### Sobrecarga y sobreescritura son cosas diferentes, la sobrecarga es la capacidad de, en una misma clase, tener 2 o mas métodos con el mismo nombre, pero con diferentes atributos o parámetros. Varios métodos que se llaman igual pero con diferentes parámetros, diferentes returns.
 
-**Modularidad**
+## **Modularidad**
 Permite hacer un agrupamiento lógico de abstracciones relacionados.
 Agrupamiento de clases.
 Cada grupo es un módulo reutilizable, que puede usarse desde diferentes módulos  clases.
