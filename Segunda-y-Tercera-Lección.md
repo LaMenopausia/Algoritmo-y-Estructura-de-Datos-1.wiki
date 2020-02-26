@@ -26,18 +26,18 @@ Se basa en los conceptos de lógica matemática (axioma, reglas de inferencia y 
 El mundo real está moldeado en objetos. EJ: C++, C#, SmallTalk
 
 
-**POO**
+# **POO**
 
 Diseñar software para arreglar un problema de la vida real. Definir atributos y comportamientos de un objeto.
 
 Conceptos Importantes:
-* Abstracción:
+* ### Abstracción:
 Interpretación o representación.
 Es una representación inexacta de la realidad
-* Abstracción es la capacidad de los humanos para crear representaciones de la realidad.
+Abstracción es la capacidad de los humanos para crear representaciones de la realidad.
 Excluir los detalles no relevantes, para enfocarme en lo que realmente importa.
 Es la forma en la que le damos solución a un problema de la vida real, pero a nuestra manera.
-* Encapsulación
+### * Encapsulación
 Empaquetamos atributos y comportamientos en los objetos.
 Asignar un bloque de memoria para asignar el objeto que se está declarando.
 Los objetos tienen la capacidad de esconder información.
