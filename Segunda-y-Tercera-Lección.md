@@ -13,7 +13,7 @@ Es el estilo fundamental de la programación.
 Forma de construir la estructura y elemento sobre programas computacionales.
 Es la forma como el lenguaje ve al mundo.
 
-* Funcional:
+* ### Funcional:
 Matemáticas y funciones para tratar de interpretar el mundo real. EJ: Scheme, Lisp, F#
 
 * Imperativo:
