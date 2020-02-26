@@ -1,6 +1,7 @@
 Fecha: 14/2/2020 y 19/2/2020
 
-**Actividad:**Comimos un chocolate y hice un resumen de la lección pasada.
+**Actividad:** Comimos un chocolate y hice un resumen de la lección pasada.
+
 **Materia:**
 
 **POO**
