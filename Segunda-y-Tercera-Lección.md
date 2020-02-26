@@ -69,7 +69,8 @@ Permite tratar diferentes objetos como si fueran lo mismo.
 Una subclase puede modificar los métodos que hereda de la padre. Esto se llama sobreescritura; modificar el código interno de un método que yo heredé de un padre. Se definió un método abstracto: es el que en una clase padre se define pero no tiene un funcionamiento, hasta que una clase hija le define el funcionamiento, el opuesto es el método concreto.
 * ### Herencia + sobreescritura = polimorfismo.
 Si yo llamo un método cuando estoy heredando, se está llamando a la copia mía.
-* ### Sobrecarga y sobreescritura son cosas diferentes, la sobrecarga es la capacidad de, en una misma clase, tener 2 o mas métodos con el mismo nombre, pero con diferentes atributos o parámetros. Varios métodos que se llaman igual pero con diferentes parámetros, diferentes returns.
+* ### Sobrecarga y sobreescritura son cosas diferentes:
+La sobrecarga es la capacidad de, en una misma clase, tener 2 o mas métodos con el mismo nombre, pero con diferentes atributos o parámetros. Varios métodos que se llaman igual pero con diferentes parámetros, diferentes returns.
 
 ## **Modularidad**
 Permite hacer un agrupamiento lógico de abstracciones relacionados.
