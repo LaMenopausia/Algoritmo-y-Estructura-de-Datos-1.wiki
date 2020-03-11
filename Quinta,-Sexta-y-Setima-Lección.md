@@ -1,7 +1,6 @@
 **Fecha: 26/2/2020, 28/02/2020, 4/03/2020**
 
 **Actividad:** Hicimos Quiz el 26/02/2020 sobre POO.
-Hicimos Quiz el 04/03/2020 sobre UML y SDLC
 
 **Materia:**
 
