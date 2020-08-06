@@ -33,3 +33,28 @@
 * Para “recorrer el árbol” debo haber visitado todos sus nodos.
 * Árbol desbalanceado es aquel donde hay muchos más niveles de un lado que del otro.
 
+## Arboles Binarios
+* Cada nodo tiene máximo 2 hijos.
+* Los dos hijos se llaman hijo izquierdo y el hijo derecho
+
+## Árboles Binarios de Búsqueda
+* No puede tener nodos con el mismo valor.
+* El hijo izquierdo debe ser menor que el nodo padre y su hijo derecho debe ser mayor que el nodo padre.
+* Se pueden implementar con arreglos,listas enlazadas o “con estructuras de datos enlazadas”.
+
+## Arboles AVL
+* Cada nodo tiene máximo 2 hijos.
+* La altura de un árbol AVL es igual a el largo del árbol-1. 
+* Factor de balanceo = altura del subárbol derecho - subárbol izquierdo, los valores deben estar entre (-1,0,1).
+* Si el arbol se desbalancea, se deben hacer rotaciones para acomododar los nodos y que quede balanceado
+
+## Splay Tree
+* Implementación más eficiente para reducir el tiempo de acceso: cada vez que se visita un nodo el nodo pasa a ser la raíz (no hay altura ni balanceo).
+**Tiene varios tipos de rotaciones:** 
+* Zig
+* Zag
+* Zig-Zag
+* Zag-Zig
+* Zig-Zig
+* Zag-Zag
+
