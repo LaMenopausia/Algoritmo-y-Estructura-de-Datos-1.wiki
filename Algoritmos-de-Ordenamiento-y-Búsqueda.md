@@ -1,6 +1,6 @@
 **Fecha:** 22/05/2020, 26/05/2020, 29/05/2020
 
-**Actividad:**
+**Actividad:** Realizamos el quiz 3 (22/05/2020) y el quiz 4 (29/05/2020)
 
 **Materia:**
 
