@@ -55,4 +55,7 @@ Aplica cuando la abstracción que tratamos de hacer tiene 2 aspectos: un objeto 
 Cuando un objeto requiere que otros cambien  no se sabe cuántos otros hay.
 Cuando un objeto debería poder notificar a otros sin asumir quienes son.
 
-Patrón de Arquitectura, Patron MVC, model view controller
+## Patrón de Arquitectura
+**Patron MVC (model view controller)**
+
+**Modelo:**Almacenamiento, base de datos.
