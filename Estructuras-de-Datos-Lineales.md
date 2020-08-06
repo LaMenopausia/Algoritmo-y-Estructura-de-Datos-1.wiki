@@ -100,3 +100,12 @@ Agregue un elemento a la parte posterior de la cola.
 Eliminar un elemento del frente.
 ### Peek: 
 Coloca el elemento del frente sin quitarlo.
+
+## Colas de prioridad
+
+* Es un más especializado Estructura de datos que un cola o una pila.
+* Es una herramienta útil en un sorprendente número de situaciones
+* Como una cola normal, tiene una parte delantera y una trasera.
+* Los elementos se eliminan de el frente.
+* Poner en cola un artículo es diferente. Los artículos son ordenado por una llave.
+* Se insertan elementos en la posición adecuada para mantener orden.
