@@ -1,4 +1,4 @@
-**Fecha:** 12/05/2020
+**Fecha:** 13/05/2020, 15/05/2020 y 20/05/2020
 
 **Actividad:**
 
@@ -53,3 +53,9 @@ objeto separado y no necesariamente adyacente en la memoria.
 
 
 Un nodo contiene un espacio para almacenar datos que es una referencia a otro nodo. Así es como se enlazan los nodos.
+
+Por lo tanto, cada nodo se compone de datos y una referencia a
+otro nodo en la lista.
+
+El último nodo de la lista "apunta" a null
+
