@@ -14,7 +14,7 @@
 * Double
 
 ### Arreglos 
-No se pueden ampliar.(no existe un keywork)
+Estructura de datos que nos permite almacenar un conjunto de datos de un mismo tipo.
 
 **código:**
 int [] a.
