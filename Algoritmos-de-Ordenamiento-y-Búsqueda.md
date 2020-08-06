@@ -56,4 +56,13 @@ Secuencia de pasos para resolver un problema: Finito, estructurado, con entradas
 * Funciona dividiendo una lista con un dato central(pivot), luego toma el primer y ultimo elemento y los compara con el pivot, si el de la izquierda es mayor que el pivot y el dato de la derecha es menor, se hace el swap.
 
 ## Radix Sort
-*  
+Radix significa la base de un sistema de números
+* Diez es la raíz del sistema decimal (base-10)
+* Dos es la base del sistema binario (base-2)
+
+**Funcionamiento**]
+
+* Radix sort desmonta el numero en dígitos y organiza los elementos de datos de acuerdo con el valor de los dígitos.
+* Observa los números como una composición numérica y los descompone según su base.
+* Utiliza el doble de memoria que el quicksort.
+
