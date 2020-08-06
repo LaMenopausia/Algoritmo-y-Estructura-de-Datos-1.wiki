@@ -30,7 +30,7 @@ int[][] a=new int[1][2].
 * Colas
 
 
-Como cualquier otro tipo de datos, ADT también tiene operaciones asociado:
+**Como cualquier otro tipo de datos, ADT también tiene operaciones asociado:**
 * Insert
 * Remove
 * contains
