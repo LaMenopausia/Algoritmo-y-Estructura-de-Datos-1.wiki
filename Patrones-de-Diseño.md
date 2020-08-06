@@ -58,4 +58,4 @@ Cuando un objeto debería poder notificar a otros sin asumir quienes son.
 ## Patrón de Arquitectura
 **Patron MVC (model view controller)**
 
-**Modelo:**Almacenamiento, base de datos.
+**Modelo:** Almacenamiento, base de datos.
