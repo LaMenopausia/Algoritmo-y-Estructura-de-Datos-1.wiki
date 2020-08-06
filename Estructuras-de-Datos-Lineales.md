@@ -46,7 +46,7 @@ int [][] nums = new int[5][4];
 
 * Una estructura de datos lineal donde cada elemento (nodo) es un
 objeto separado y no necesariamente adyacente en la memoria.
-**Una estructura de datos dinámica**
+* **Una estructura de datos dinámica**
 * El número de nodos no es fijo.
 * Una lista enlazada puede crecer y reducir su tamaño
 * Cualquier aplicación que tenga que tratar con un número desconocido de objetos necesitarán usar una lista enlazada.
