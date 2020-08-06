@@ -60,9 +60,44 @@ Radix significa la base de un sistema de números
 * Diez es la raíz del sistema decimal (base-10)
 * Dos es la base del sistema binario (base-2)
 
-**Funcionamiento**]
-
+**Funcionamiento**
 * Radix sort desmonta el numero en dígitos y organiza los elementos de datos de acuerdo con el valor de los dígitos.
 * Observa los números como una composición numérica y los descompone según su base.
 * Utiliza el doble de memoria que el quicksort.
 
+# Algoritmos de Búsqueda:
+**Solo funcionan en estructuras ordenadas**
+
+## Binary Search
+* Compara el elemento de entrada con el medio de la lista.
+* Si el elemento de entrada coincide, devolver el índice a ese elemento
+* De lo contrario, ejecuta el algoritmo con al sublista derecha o izquierda, dependiendo de si el valor de entrada es mayor o menor que el elemento medio de cada sublista
+
+## Interpolation Search
+* Modificación de búsqueda binaria
+* En cada paso intenta calcular dónde está el número puede ser.
+* Basado en la idea de buscar una persona en el directorio telefónico. Si estás buscando a Bob, sabes debería ser al principio.
+
+## Hash Search
+* Mapea grandes conjuntos de datos a pequeños conjuntos.
+* Es un método de búsqueda rápido
+* La función hash permite buscar y asignar un índice a un valor.
+* Puede asignar varias claves al mismo índice
+* Cada ranura en la tabla hash ha asignado un conjunto de datos
+
+### Modular Arithmetic
+* Usa un número primo
+* Índex es el residuo de dividir la clave entre un número(módulo).
+
+### Mid-Square Method
+* Ajusta el valor clave
+* Toma los dígitos del medio r del resultado
+* Da un valor entre 0 y (2 ^ r) -1
+
+### Truncation method
+* Ignora parte del dato y use el resto como índex de lista.
+* No es necesario obtener números sucesivos.
+
+### Folding method
+* Divide la llave en partes
+* Combine estas partes (podría estar utilizando el operador / * + -)
