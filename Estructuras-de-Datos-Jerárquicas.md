@@ -63,8 +63,12 @@
 * Hay un tipo especial de árbol que se puede utilizar para implementar una cola prioritaria: Heap
 
 
-** Un heap es un árbol binario con lo siguiente caracteristicas**
+**Un heap es un árbol binario con lo siguiente caracteristicas**
 * Está completo
 * Implementado como un arreglo
 * Satisface la condición del heap
 
+## N-ary Trees
+* Como su nombre lo indica, en un árbol n-ario, cada nodo puede tener un arbitrario numero de hijos.
+➔Son definitivamente más difíciles de implementar que los árboles binarios
+➔También llamados árboles no binarios, general árboles o árboles k-ary
