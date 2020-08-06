@@ -6,7 +6,7 @@ Fecha: 14/2/2020 y 19/2/2020
 
 # **POO**
 
-Palabras claves: Atributos, comportamientos.
+**Palabras claves:** Atributos, comportamientos.
 
 ## **Paradigma:**
 Es el estilo fundamental de la programación.
