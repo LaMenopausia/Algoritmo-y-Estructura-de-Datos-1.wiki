@@ -7,14 +7,15 @@
 Lo que hace es abstraer el proceso de instanciación: tratamos de lograr que el sistema en general sea independiente del proceso mediante el cual los objetos se crean, componen o se representan.
 
 **Tiene 2 enfoques:**
+
 Encapsular el conocimiento acerca de las clases concretas que el sistema usa.
 Esconde como las instancias de las clases que se crean y se construyen/trabajan en conjunto.
 
-**Propósito de Singleton:** 
+### Propósito de Singleton:
 Asegurarnos que la clase tiene sólo una instancia y provee un punto de acceso global a esta instancia.
 Se asegura de que no se puedan crear varias instancias.
 
-**Abstract Factory:**
+### Abstract Factory:
 **Propósito:** provee un interfaz para crear familias de objetos relacionados o dependientes, sin especificar su clase concreta.
 Normalmente una sola instancia de Concrete Factory, se crea un runtime.
 
@@ -24,7 +25,7 @@ Describe formas de componer objetos para realizar nuevas funcionalidades.
 Cambia la composición en runtime.
 
 ## Facede:
-Propósito: Proveer una interfaz unificada para un conjunto de interfaces del subsistema. Facade define un nivel de interface más alto, que hace más fácil el utilizar el subsistema.
+**Propósito:** Proveer una interfaz unificada para un conjunto de interfaces del subsistema. Facade define un nivel de interface más alto, que hace más fácil el utilizar el subsistema.
 
 **se aplica cuando:**
 queremos proveer de una interfaz sencilla a sistemas complejos.
