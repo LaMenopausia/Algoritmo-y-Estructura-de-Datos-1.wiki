@@ -59,3 +59,44 @@ otro nodo en la lista.
 
 El último nodo de la lista "apunta" a null
 
+## Lista doblemente enlazada
+
+* La ventaja es que facilita la navegación hacia atrás de la lista. Ya que cuenta con navegación hacia adelante y hacia atras
+* Cada nodo tiene dos referencias a otros nodos en lugar de uno. El primero es un enlace al siguiente nodo, como una simple lista y el segundo es un enlace a el nodo anterior.
+
+## Lista Circular
+
+* Si cambiamos la referencia del último nodo para apuntar al primer nodo, tendremos una lista circular.
+* Podemos recorrer toda la lista a partir de cualquier nodo.
+
+## Pila
+* Una pila permite el acceso a un solo elemento de datos: el último elemento insertado.
+* Si elimina este elemento, puede acceder al penúltimo elemento insertado, y así sucesivamente.
+* Naturaleza LIFO (último en entrar, primero en salir)
+* Los procesadores usan pilas intensivamente.
+* Los compiladores usan pilas para interpretar el lenguaje de programación.
+
+**Stack tiene tres operaciones principales:**
+### Pop: 
+Elimina el elemento en la parte superior de la pila.
+
+### Push: 
+Agrega un nuevo elemento en la parte superior de la pila.
+
+### Peek: 
+Obtiene el elemento en la parte superior sin eliminarlo.
+
+No hay otra forma de atravesar la pila, solo a través del empuje
+y operaciones pop.
+
+## Colas
+* Similar a una pila pero sigue una naturaleza FIFO (primero en entrar, primero en salir).
+* Internamente, el sistema operativo utiliza colas de forma intensiva(colas de impresión, entrada de teclado).
+
+**La cola admite tres operaciones principales:**
+### Enqueue: 
+Agregue un elemento a la parte posterior de la cola.
+### Dequeue: 
+Eliminar un elemento del frente.
+### Peek: 
+Coloca el elemento del frente sin quitarlo.
