@@ -50,3 +50,6 @@ objeto separado y no necesariamente adyacente en la memoria.
 * El número de nodos no es fijo.
 * Una lista enlazada puede crecer y reducir su tamaño
 * Cualquier aplicación que tenga que tratar con un número desconocido de objetos necesitarán usar una lista enlazada.
+
+
+Un nodo contiene un espacio para almacenar datos que es una referencia a otro nodo. Así es como se enlazan los nodos.
