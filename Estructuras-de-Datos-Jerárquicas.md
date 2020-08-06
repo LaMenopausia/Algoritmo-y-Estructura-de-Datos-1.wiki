@@ -1,4 +1,4 @@
-**Fecha:** 10/06/2020, 12/06/2020, 17/06/2020 y 19/06/2020 
+**Fecha:**
 
 **Actividad:**
 
@@ -57,4 +57,14 @@
 * Zag-Zig
 * Zig-Zig
 * Zag-Zag
+
+## Heap
+* Tradicionalmente, una cola prioritaria puede ser implementado con matrices o lista vinculada
+* Hay un tipo especial de árbol que se puede utilizar para implementar una cola prioritaria: Heap
+
+
+** Un heap es un árbol binario con lo siguiente caracteristicas**
+* Está completo
+* Implementado como un arreglo
+* Satisface la condición del heap
 
